@@ -1,0 +1,89 @@
+{
+  "logistic_regression": {
+    "accuracy": 0.7543,
+    "precision_attack": 0.9177,
+    "recall_attack": 0.6242,
+    "f1_attack": 0.7431,
+    "confusion_matrix": [
+      [
+        8993,
+        718
+      ],
+      [
+        4822,
+        8011
+      ]
+    ]
+  },
+  "random_forest": {
+    "accuracy": 0.7761,
+    "precision_attack": 0.9689,
+    "recall_attack": 0.6267,
+    "f1_attack": 0.7611,
+    "confusion_matrix": [
+      [
+        9453,
+        258
+      ],
+      [
+        4790,
+        8043
+      ]
+    ],
+    "top_features": [
+      [
+        "src_bytes",
+        0.142
+      ],
+      [
+        "dst_bytes",
+        0.1123
+      ],
+      [
+        "flag_SF",
+        0.0601
+      ],
+      [
+        "same_srv_rate",
+        0.0535
+      ],
+      [
+        "diff_srv_rate",
+        0.0473
+      ],
+      [
+        "dst_host_srv_count",
+        0.0436
+      ],
+      [
+        "dst_host_same_srv_rate",
+        0.0431
+      ],
+      [
+        "count",
+        0.0403
+      ],
+      [
+        "dst_host_diff_srv_rate",
+        0.0383
+      ],
+      [
+        "srv_serror_rate",
+        0.0327
+      ]
+    ]
+  },
+  "random_forest_heldout_known_attacks": {
+    "test_rows": 25195,
+    "accuracy": 0.999,
+    "precision_attack": 0.9995,
+    "recall_attack": 0.9985,
+    "f1_attack": 0.999
+  },
+  "dataset": {
+    "train_rows": 125973,
+    "test_rows": 22544,
+    "train_attack_share": 0.4654,
+    "test_attack_share": 0.5692
+  }
+}
